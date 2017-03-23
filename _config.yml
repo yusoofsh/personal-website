@@ -1,18 +1,18 @@
 # Site settings
-title: Raghav Ramesh
-description: 'Software Engineer at G Element'
-url: 'http://raghavramesh.com'
+title: Yusoof Mohammad
+description: 'Feeling small yet?'
+url: 'http://fuzuyx.github.io'
 baseurl: '/'
-google_analytics: 'UA-56675128-1'
-disqus_shortname: 'raghavs-blog'
+google_analytics: 'UA-96105344-1'
+disqus_shortname: 'fuzuyx'
 
 author:
-  name: 'Raghav Ramesh'
-  email: raghavramesh94@gmail.com
-  twitter_username: raghavramesh94
-  # facebook_username: raghav213
-  github_username:  RaghavRamesh
-  linkedin_username:  raghavramesh21
+  name: 'Yusoof Mohammad'
+  email: yusoof@outlook.co.id
+  twitter_username: everekt
+  facebook_username: everekt
+  github_username:  fuzuyx
+  instagram_username:  everekt
 
 defaults:
   -
