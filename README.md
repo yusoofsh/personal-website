@@ -1,20 +1,45 @@
-# Website
->This is my personal website
+# jekyll-uno
 
-## What
-A website is a collection of related web pages, including multimedia content, typically identified with a common domain name, and published on at least one web server. [wikipedia](https://en.wikipedia.org/wiki/Website)
+Jekyll-Uno - a minimal, responsive theme for Jekyll based on the [Uno](https://github.com/daleanthony/Uno) theme for Ghost.
 
-## Who
-This thing not living, but who knows it live someday on future?
+> :warning:
+  This theme requires ruby and rubygems installed
 
-## When
-Now, anytime
+### Features
 
-## Why
-Cuz, nowadays people express themself with this
+* Clean layout
+* Resposive layout
+* Pagination
+* Syntax highlighting
+* Social links
+* Tags listing page
+* Categories listing page
+* Google Analytics integration
+* Disqus integration
 
-## Where
-Here, everywhere
+---
 
-## How?
-Tired explaining, plz explore the internet
+### Install and Test
+
+1. Download or clone repo `git clone git@github.com:joshgerdes/jekyll-uno.git`
+2. Enter the folder: `cd jekyll-uno/`
+3. If you don't have bundler installed: `gem install bundler`
+3. Install Ruby gems: `bundle install`
+4. Start Jekyll server: `bundle exec jekyll serve --watch`
+
+Access via: [http://localhost:4000/jekyll-uno/](http://localhost:4000/jekyll-uno/)
+
+---
+
+### Demo and Download
+
+[Demo](http://joshgerdes.com/jekyll-uno/)
+[Download](https://github.com/joshgerdes/jekyll-uno/archive/master.zip)
+
+![jekyll-uno - free Jekyll theme](/screenshot.png)
+
+---
+
+### Copyright and license
+
+It is under [the MIT license](/LICENSE).
