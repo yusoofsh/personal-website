@@ -1,6 +1,6 @@
 # Site settings
 title: Yusoof Mohammad
-description: 'Feeling small yet?'
+description: 'How big are you?'
 url: 'http://fuzuyx.github.io'
 baseurl: '/'
 google_analytics: 'UA-96105344-1'
@@ -8,11 +8,11 @@ disqus_shortname: 'fuzuyx'
 
 author:
   name: 'Yusoof Mohammad'
-  email: yusoof@outlook.co.id
-  twitter_username: everekt
-  facebook_username: everekt
+  email: yusoof@email.com
+  twitter_username: fuzuyx
+  facebook_username: fuzuyx
   github_username:  fuzuyx
-  instagram_username:  everekt
+  instagram_username:  fuzuyx
 
 defaults:
   -
