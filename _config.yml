@@ -1,14 +1,14 @@
 # Site settings
 title: Yusoof Mohammad
 description: 'my little hub on the web, my scratch-pad, my thought emitter, my blog'
-url: 'http://fuzuyx.github.io'
+url: 'https://fuzuyx.tech'
 baseurl: '/'
 google_analytics: 'UA-96105344-1'
 disqus_shortname: 'fuzuyx'
 
 author:
   name: 'Yusoof Mohammad'
-  email: yusoof@email.com
+  email: me@fuzuyx.tech
   twitter_username: fuzuyx
   facebook_username: fuzuyx
   github_username:  fuzuyx
