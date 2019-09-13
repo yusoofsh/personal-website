@@ -1,3 +1,6 @@
+[![Netlify Status](https://api.netlify.com/api/v1/badges/dbbaa273-06b5-4f1b-a6f0-fc3f72c59859/deploy-status)](https://app.netlify.com/sites/fuzuyx/deploys)
+
+
 # Website
 >This is my personal website
 
